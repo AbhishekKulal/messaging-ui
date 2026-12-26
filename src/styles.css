@@ -1,0 +1,25 @@
+@import 'tailwindcss';
+
+/*
+  Themeable surface. Hosts override via the `theme` prop on MessagingProvider
+  or by setting these custom properties themselves under `.ncm`.
+*/
+.ncm {
+  --ncm-accent: #2563eb;
+  --ncm-accent-foreground: #ffffff;
+  --ncm-bg: #ffffff;
+  --ncm-bg-subtle: #f8fafc;
+  --ncm-bg-incoming: #f1f5f9;
+  --ncm-foreground: #0f172a;
+  --ncm-muted: #64748b;
+  --ncm-border: #e2e8f0;
+  --ncm-danger: #dc2626;
+  --ncm-radius: 0.75rem;
+
+  color: var(--ncm-foreground);
+  background: var(--ncm-bg);
+}
+
+.ncm * {
+  border-color: var(--ncm-border);
+}
